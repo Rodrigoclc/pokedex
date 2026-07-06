@@ -32,7 +32,7 @@ export const typography = {
   h3: "18px",
   body: "14px",
   label: "12px",
-  caption: "11pc",
+  caption: "11px",
 } as const;
 
 export const spacing = {
