@@ -1,3 +1,28 @@
+# Pokédex React
+
+Projeto de estudo para praticar React, TypeScript, arquitetura em camadas e consumo da PokeAPI.
+
+O objetivo deste repositório não é receber a aplicação pronta por IA, mas manter documentação, contratos e checklists para guiar a implementação manual.
+
+## Guias do Projeto
+
+- [Guia de arquitetura](docs/architecture-guide.md)
+- [Especificação de layout](docs/layout-spec.md)
+- [Roadmap de estudo e implementação](docs/roadmap.md)
+- [Contrato do PokemonCard](docs/component-contracts/pokemon-card.md)
+
+## Fluxo Arquitetural
+
+```text
+Page -> Store -> Service -> HttpClient -> API
+```
+
+## Primeiro Marco
+
+O primeiro componente recomendado é o `PokemonCard`, começando com dados mockados e sem integração com a PokeAPI. Isso permite praticar contrato de componente, tipagem, Emotion, tokens visuais e responsividade antes de entrar em estado assíncrono.
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
